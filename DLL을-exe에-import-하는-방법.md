@@ -1,0 +1,1 @@
+http://www.drdobbs.com/packing-dlls-in-your-exe/184416443
