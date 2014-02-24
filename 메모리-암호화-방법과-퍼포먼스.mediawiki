@@ -1,0 +1,39 @@
+=메모리 암호화 방법=
+* blowfish (openssl)
+* md5 + SHA1
+* xor 연산을 이용한 간단한 암호화
+* Checksum 변수를 만들어 메모리 수정을 검출
+* 임의의 암호 키를 설정하는 쓰레드를 만들어 변수의 값을 보호한다
+* [http://wininternal.tistory.com/1]
+
+=예시=
+<pre>
+struct EncodeInt  
+{  
+    BYTE Encoded;  
+    EncodeInt(int value)  
+    {  
+        Encoded = 암호화하기(value);  
+    }  
+  
+    const EncodeInt & operator= (const EncodeInt &rhs);  
+    const EncodeInt & operator* (const EncodeInt &rhs);  
+    int Get()  
+    {  
+        int value = 암호화풀기(Encoded);  
+        return value;  
+    }  
+};  
+  
+int main()  
+{  
+    int damage;  
+    int life;  
+    EncodeInt encodeDamage(damage);  
+    EncodeInt encodeLife(life);  
+  
+    EncodeInt result =  encodeLife - encodeDamage;  
+  
+    return 0;  
+}  
+</pre>
