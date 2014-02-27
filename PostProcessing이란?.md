@@ -17,6 +17,8 @@ PostProcessing을 적용하는 방법은 다음 방법을 통해 할 수 있다.
 4. 렌더 타켓을 화면 스크린으로 변경한 뒤 기록한 텍스쳐를 출력한다.
 5. 짜잔 적용되었따. 멋있따.
 
+***
+
 참고할만한 링크
 -------------
 * http://www.leadwerks.com/files/Tutorials/CPP/Post-Processing_Effects.pdf
