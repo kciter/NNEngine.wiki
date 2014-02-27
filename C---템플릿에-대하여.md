@@ -43,5 +43,7 @@ int main() {
 위 코드의 `template <class T>`에서 T는 자료형을 의미하는데, 어떤 형태라도 사용할 수 있음을 의미한다. 만약 개발자가 int 자료형을 사용한다면 T는 int로 치환될 것이고 이 클래스는 int형 자료를 위한 클래스가 될 것이다.<br>
 템플릿의 사용 방법은 위 메인 함수에서 사용 된 것 처럼 `클래스명<자료형>`으로 사용된다.
 
+***
+
 * 자세한 내용 링크
   * http://www.joinc.co.kr/modules/moniwiki/wiki.php/Site/C%2B%2B/Documents/Template
